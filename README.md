@@ -1,8 +1,6 @@
 CÁLCULO NUMÉRICO APLICADO (UnB 2026/2) - Claudio Brandalise
 ================================================================
 
-Só precisa de numpy e matplotlib (pip install numpy matplotlib).
-Os gráficos abrem em janelas no final (plt.show).
 
 Atividades/
   AP01  bisseção e falsa posição ........ canal retangular (Manning)
